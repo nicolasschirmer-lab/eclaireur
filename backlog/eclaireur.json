@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "revision": 41,
+  "observedOn": "2026-12-31",
+  "sourceBlob": "54262c81a4ec3aadb9977aa3006b865f6aa029ee",
+  "source": "https://github.com/nicolasschirmer-lab/BaBanking/blob/feature/portfolio-registry/data/portfolio-registry.js",
+  "project": {
+    "id": "eclaireur",
+    "name": "Éclaireur",
+    "coverage": "documented",
+    "items": [
+      {
+        "ref": "AUD-ECLAIREUR-1",
+        "title": "Recette fonctionnelle autonome",
+        "priority": "P1",
+        "status": "À cadrer / développer — préconisation audit",
+        "source": "https://github.com/nicolasschirmer-lab/BaBanking/issues/21",
+        "criteria": "Scénarios reliés aux exigences"
+      },
+      {
+        "ref": "AUD-ECLAIREUR-2",
+        "title": "Exécution navigateur et mobile",
+        "priority": "P1",
+        "status": "À cadrer / développer — préconisation audit",
+        "source": "https://github.com/nicolasschirmer-lab/BaBanking/issues/21",
+        "criteria": "Preuves et anomalies reproductibles"
+      },
+      {
+        "ref": "DS-012",
+        "title": "Adoption du Design System commun",
+        "priority": "P1",
+        "status": "À cadrer / développer",
+        "source": "https://github.com/nicolasschirmer-lab/BaBanking/issues/24",
+        "roadmapSprint": 6,
+        "criteria": "Audit applicabilité, tokens et composants partagés, identité visuelle adaptable, accessibilité, responsive, mode sombre, tests visuels et IQC ; dérogation motivée si nécessaire.",
+        "owner": "Architecte"
+      },
+      {
+        "ref": "TECH-ANG-016",
+        "title": "Migration frontend Angular / TypeScript",
+        "priority": "P2",
+        "status": "À cadrer / développer",
+        "source": "https://github.com/nicolasschirmer-lab/BaBanking/issues/22",
+        "roadmapSprint": 6,
+        "criteria": "Audit applicabilité, migration incrémentale, Design System, parité fonctionnelle, benchmarks IQC, rollback, Go Sentinelle ; dérogation motivée par Architecte si contre-indication.",
+        "owner": "Architecte"
+      }
+    ],
+    "source": "https://github.com/nicolasschirmer-lab/BaBanking/issues/21"
+  }
+}
