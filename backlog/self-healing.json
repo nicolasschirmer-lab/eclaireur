@@ -1,0 +1,20 @@
+{
+  "source": "BaBanking feature/portfolio-registry backlog/self-healing.json",
+  "items": [
+    {
+      "ref": "SH-001",
+      "owner": "ÉCLAIREUR",
+      "title": "Detection and incident evidence",
+      "priority": "P0",
+      "status": "planned"
+    },
+    {
+      "ref": "SH-TEC-03",
+      "owner": "ÉCLAIREUR",
+      "title": "Prédiagnostic borné et couverture contractuelle",
+      "roadmapSprint": 0,
+      "priority": "P0",
+      "status": "planned"
+    }
+  ]
+}
